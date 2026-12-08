@@ -4,6 +4,7 @@
 import streamlit as st
 import numpy as np
 import pandas as pd
+from PIL import Image
 
 st.title("Web App")
 st.write("**いま修正しました**")
@@ -22,3 +23,6 @@ data = {
 map_data = pd.DataFrame(data)
 # 地図に散布図を描く
 st.map(map_data)
+
+image = Image.open('dog.jpg')
+st.image(image,width=400)
